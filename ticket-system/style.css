@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    margin: 5px;
+    padding: 10px;
+}
+
+.ticket {
+    background: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-left: 5px solid blue;
+    border-radius: 8px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.ticket button {
+    margin-top: 5px;
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px;
+}
